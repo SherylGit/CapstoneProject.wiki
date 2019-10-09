@@ -8,6 +8,8 @@
 
 [[Schedule| Project Schedule]]
 
+[[Meeting Minutes| Project Meeting Minutes]]
+
 [[Abstract| Project Abstract]]
 
 [[Literature Review| Project Review]]
