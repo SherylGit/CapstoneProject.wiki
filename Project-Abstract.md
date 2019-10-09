@@ -6,7 +6,7 @@ To address this issue, financial institutions and lenders try to assess the risk
 
 With the development of blockchain and the internet of things (IoT), financial institutions could process real-time assessments within a shorter time and with fewer costs. Nowadays, big data technology, such as machine learning and data streaming tools, offers the platform for advanced automated processes. 
 
-This project will build a real-time and automatic credit risk assessment system by using big data techniques. A public dataset, Default of <a href="https://www.kaggle.com/uciml/default-of-credit-card-clients-dataset">Credit Card Clients Dataset</a> from Kaggle (https://www.kaggle.com/uciml/default-of-credit-card-clients-dataset), provides 30000 observations and will be used. Data clean and machine learning algorithms, such as supervised-classification and regression, will be introduced. Python, Apache Spark, and data-related libs or software will be applied. This project is also updated in the <a href="GitHub repository">Credit Card Clients Dataset</a>.
+This project will build a real-time and automatic credit risk assessment system by using big data techniques. A public dataset, Default of <a href="https://www.kaggle.com/uciml/default-of-credit-card-clients-dataset">Credit Card Clients Dataset</a> from Kaggle, provides 30000 observations and will be used. Data clean and machine learning algorithms, such as supervised-classification and regression, will be introduced. Python, Apache Spark, and data-related libs or software will be applied. This project is also updated in the <a href="GitHub repository">GitHub repository</a> and can be checked from <a href="https://sherylgit.github.io">the project git-host website</a> .
 
 <br><br>
 
